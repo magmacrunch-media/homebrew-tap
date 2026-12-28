@@ -3,20 +3,12 @@ class Magmacrunch < Formula
 
   desc "Terminal arcade - a card grid of every installed cabinet"
   homepage "https://github.com/magmacrunch-media/magmacrunch"
-  url "https://files.pythonhosted.org/packages/a1/02/77545e2210ddc73e8bf92ce93dec4cfd4e4b1e817d047390f2c9c28fadb8/magmacrunch-0.20.0.tar.gz"
-  sha256 "db2435482301e277cb3a5ae432694816513c971b3b4fcef50921b58910a6983f"
+  url "https://files.pythonhosted.org/packages/a0/50/d7bfd9cff4ecf3d3e6bb28c970ff88024ef6c070f03244c6966a48a92d21/magmacrunch-0.20.1.tar.gz"
+  sha256 "6fd367adadbf5f1087df8098b2d5aefb69008f8cf5c2a7f52ec9f72303117326"
   # Not an open-source licence. The engine underneath (texastoast) is
   # Apache-2.0; the arcade and the games it seats are not, and a package cannot
   # be more permissive than what it depends on.
   license "PolyForm-Noncommercial-1.0.0"
-
-  bottle do
-    root_url "https://github.com/magmacrunch-media/homebrew-tap/releases/download/magmacrunch-0.20.0"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:   "5713ead45580cd29047ef81c2a1abb838f64ca37a4e28e67a093dc02f889a1f0"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia: "1fc1c29a0321843844f87821808842179c45310a1c529e44693e5eeef183ecb8"
-    sha256 cellar: :any_skip_relocation, arm64_linux:   "2837487ed6bc2a43723a2751a55be50066c0938e9619ac271f3c30e2da6a4e9f"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:  "c7c6616271b00f12a7748315ea7b824d0422a54ab1359af86bdf2d58b425517b"
-  end
 
   depends_on "python@3.12"
 
