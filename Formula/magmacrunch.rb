@@ -3,31 +3,23 @@ class Magmacrunch < Formula
 
   desc "Terminal arcade - a card grid of every installed cabinet"
   homepage "https://github.com/magmacrunch-media/magmacrunch"
-  url "https://files.pythonhosted.org/packages/89/ae/2b9ce2958b7caad276901c2c06f59346782fdba626539640656faa4bd2da/magmacrunch-0.19.5.tar.gz"
-  sha256 "3a2587862eda310a624df7f980637cd241bf34bcd8dfa4b4e9ff9029c53bf95e"
+  url "https://files.pythonhosted.org/packages/a1/02/77545e2210ddc73e8bf92ce93dec4cfd4e4b1e817d047390f2c9c28fadb8/magmacrunch-0.20.0.tar.gz"
+  sha256 "db2435482301e277cb3a5ae432694816513c971b3b4fcef50921b58910a6983f"
   # Not an open-source licence. The engine underneath (texastoast) is
   # Apache-2.0; the arcade and the games it seats are not, and a package cannot
   # be more permissive than what it depends on.
   license "PolyForm-Noncommercial-1.0.0"
 
-  bottle do
-    root_url "https://github.com/magmacrunch-media/homebrew-tap/releases/download/magmacrunch-0.19.5"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:   "2ca233ac302c4c1311aab6090f03fab629a914e7389cb2152b0600873c27acf1"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia: "f7112b4e64c97429fef5ac23922d9ead45e333019822dfa22162be8ea6535423"
-    sha256 cellar: :any_skip_relocation, arm64_linux:   "b6438c2f14ec3ab93ddb07e257d66ad0bdaaf56dcd49cb06910effd67fc42c92"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:  "66722501dae6c1aa750e6e354f6e3b862df2b8df3a6ecfc4bd2d225a9bb9ff0e"
-  end
-
   depends_on "python@3.12"
 
   resource "linkify-it-py" do
-    url "https://files.pythonhosted.org/packages/45/98/7a1a5f31fd5c7ba93e963b168e244b8e3dd705b3d2a718e3c3307583bf57/linkify_it_py-2.2.0.tar.gz"
-    sha256 "907acd2d17ac1fbb9ddb62c8957ccbd6158cac602231a15c3b0cd1e215f03cee"
+    url "https://files.pythonhosted.org/packages/eb/8a/96f4a7347bf753e2b383d4b6234ad3a913549015472884c85ff3705b6663/linkify_it_py-2.2.3.tar.gz"
+    sha256 "a0b0f5a80780d0898e414976c3f1aebba64247f2cdcefaa3f9565a8e1af7a767"
   end
 
   resource "magmacrunch-backgammon" do
-    url "https://files.pythonhosted.org/packages/37/4e/2850f6f2bea779e3f2cdaad072360125dc4a2efbd2f651f4200dad9ec471/magmacrunch_backgammon-0.1.3.tar.gz"
-    sha256 "46d4bddd52dbd40736c4eabfa7ab4eefc0b9dbaf979fc525c5cbf35adcdd9c8b"
+    url "https://files.pythonhosted.org/packages/c5/c2/1c34bc3dfc7957c20c3000307fd6ab9cfb07c23ff80a1d276621944920c8/magmacrunch_backgammon-0.1.4.tar.gz"
+    sha256 "4058ca040ee7c3cdca6e9fc3c81e42d99b9e3eef93721c2187b9739ff7393efe"
   end
 
   resource "magmacrunch-caldera" do
@@ -36,23 +28,23 @@ class Magmacrunch < Formula
   end
 
   resource "magmacrunch-checkers" do
-    url "https://files.pythonhosted.org/packages/c9/6d/50ed245da658d9bf0cb3ea52d10e0f040d984dce174d2ea5054427d06fc4/magmacrunch_checkers-0.1.3.tar.gz"
-    sha256 "61c81cebcc3b576e7da6f9af8a701c7b830b2a2055594d03e03bc5c117ee3c03"
+    url "https://files.pythonhosted.org/packages/2c/fb/b674d965acf64b7fd013be59ce5c4d229858b57dabdfcfeae5b295bb74bf/magmacrunch_checkers-0.1.4.tar.gz"
+    sha256 "9f33d4a9be60474e23dcadf7a27025aed8f3c31573627aa3b58513d555a8eeac"
   end
 
   resource "magmacrunch-chess" do
-    url "https://files.pythonhosted.org/packages/57/0c/339519e546650a523dcf179891a56ba3dff0fa08c1b6db568755df22adf4/magmacrunch_chess-0.1.4.tar.gz"
-    sha256 "9aafab9bf9262417ba0f4c2bbd5e451cd8bc13a1a43242ae3245bb2a8265ac59"
+    url "https://files.pythonhosted.org/packages/56/2c/0b85ecc5195dadf02329e06314d5841107f314fefae7a73fdf838df7c53b/magmacrunch_chess-0.1.5.tar.gz"
+    sha256 "858bd99ae2c416fefe5454dd5abb224911edc502064339ead5e40f0cb168125c"
   end
 
   resource "magmacrunch-chinese-checkers" do
-    url "https://files.pythonhosted.org/packages/d5/ba/4319240f4b6affcad319abaff15ab23eddbb99f0617c55c359d6660e0073/magmacrunch_chinese_checkers-0.1.3.tar.gz"
-    sha256 "adcb052ca5e6e9b178ac41704811055f1d5e43ac4af7bbd271652812b96eeefa"
+    url "https://files.pythonhosted.org/packages/ee/33/0803b412253e188679277cdeaa5696759d0ac11890cb0a828974efedbcce/magmacrunch_chinese_checkers-0.1.4.tar.gz"
+    sha256 "a1e3f99dbf34b46689a1f595fc1797f64f94c3978f66f206957eb3e18492f7c3"
   end
 
   resource "magmacrunch-cribbage" do
-    url "https://files.pythonhosted.org/packages/77/42/c8ce9c8c5bd2d9dc2a39f32931d2f56840cc8ea9d64d53d445b2e1a8f38f/magmacrunch_cribbage-0.1.3.tar.gz"
-    sha256 "8d70d568081071637e9fd56060d1ae10627bcbc4806ba1084af5ac1a18583ef1"
+    url "https://files.pythonhosted.org/packages/14/63/d4c425d1ce1776ecd53eb7bd5ad133c8ff7df174e6581538e983ef8bad10/magmacrunch_cribbage-0.1.4.tar.gz"
+    sha256 "62d75a3cffac18ba891157af3110e12ee154f2f3c6a40b2150ec9e6588537d23"
   end
 
   resource "magmacrunch-fifteen-puzzle" do
@@ -86,8 +78,8 @@ class Magmacrunch < Formula
   end
 
   resource "magmacrunch-scandinavian-stud" do
-    url "https://files.pythonhosted.org/packages/fa/f3/cc0eb0ac2e688f4c1099c9faaf4990038074f26fe9374d4edec51575ad10/magmacrunch_scandinavian_stud-0.1.2.tar.gz"
-    sha256 "e5eeeaacc6beeba1fa52ceee49f7fe90c82ef88a8be1da5e365b15b6371136fb"
+    url "https://files.pythonhosted.org/packages/50/4b/0535bd11a7ee5d3c14333b5e9d2064e79589af8c76ce4ba82a6076ceada7/magmacrunch_scandinavian_stud-0.1.3.tar.gz"
+    sha256 "b618002eb46398205be3e59c70a7e291704090971e9a4976a5e53554b9e422eb"
   end
 
   resource "magmacrunch-solitaire" do
@@ -116,13 +108,13 @@ class Magmacrunch < Formula
   end
 
   resource "markdown-it-py" do
-    url "https://files.pythonhosted.org/packages/16/fc/cee2c45553c9a9bf77d8b0c391560c556d7ed756b1f0bb35eb5d48db09ea/markdown_it_py-4.3.0.tar.gz"
-    sha256 "91a58fa5b72c71a40cf7177250fd767480d7a2bb3ac426ccfb76fb90305fdaaa"
+    url "https://files.pythonhosted.org/packages/d6/42/7307c420a8571c10f5a10ecc9f5cccbb433093f4ba69e03f32efb09e05e6/markdown_it_py-4.4.0.tar.gz"
+    sha256 "fd3818d620986c906b06e15cd8d2013a55fe58c948ce1fe6f2ebf926145a0503"
   end
 
   resource "mdit-py-plugins" do
-    url "https://files.pythonhosted.org/packages/ad/a4/77a4e1be19fd9b08993c76d5e54979ac836b327754f1f5fecfed1b56cc67/mdit_py_plugins-0.7.0.tar.gz"
-    sha256 "26d2179227aaf4d1dc7acffe7a738cbd15cade6b5a61cff0a2cbf9fed93efede"
+    url "https://files.pythonhosted.org/packages/29/89/fdbd5e6b47375564709eacb00d1c546e5f707d2a4e834e40ba8e7f77460d/mdit_py_plugins-0.8.0.tar.gz"
+    sha256 "7a6e8cfb7e01906ea60ac6d81b2375090a06e32484fcf2f6aa55dd56b00c3c26"
   end
 
   resource "mdurl" do
@@ -131,13 +123,13 @@ class Magmacrunch < Formula
   end
 
   resource "platformdirs" do
-    url "https://files.pythonhosted.org/packages/a6/2c/ec57eede0db493e61443c76ac7b4d24e94a24050afb3d598bf3678487f75/platformdirs-4.14.7.tar.gz"
-    sha256 "5472257c1cf97a14658af52997011c7e59e4aebf3a24950b973c11b579e1b074"
+    url "https://files.pythonhosted.org/packages/b8/8d/c3b0840a40572d99481fdec63432d5c628be59b9757f1c94252c6196a8b6/platformdirs-4.16.0.tar.gz"
+    sha256 "95b650a05a7ff99a7b1dc618e19ae3fd4711431d0bd42fef3ece7d4014b6a2ef"
   end
 
   resource "pygments" do
-    url "https://files.pythonhosted.org/packages/49/2e/ced460408999b33da6b31b0021b0f37d329e202d4169aeb164493778f25b/pygments-2.21.0.tar.gz"
-    sha256 "610ca751c9bc2492b38eb9a38a7fbc93edbbb2d7182edaf34e66ae493dee5c8c"
+    url "https://files.pythonhosted.org/packages/79/ed/5d12f19e8ad5e6a2ba0e1e10cdb1de6ee77a266065dc893645412aeb82bc/pygments-2.21.1.tar.gz"
+    sha256 "53c6f74de0141a082ac434e208b3f467b4698804b75b40e5e1570f331b04243d"
   end
 
   resource "rich" do
