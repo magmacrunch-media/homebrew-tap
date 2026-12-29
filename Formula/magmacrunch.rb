@@ -2,7 +2,7 @@ class Magmacrunch < Formula
   include Language::Python::Virtualenv
 
   desc "Terminal arcade - a card grid of every installed cabinet"
-  homepage "https://github.com/magmacrunch-media/magmacrunch"
+  homepage "https://magmacrunch.com/ware/magmacrunch/"
   url "https://files.pythonhosted.org/packages/a0/50/d7bfd9cff4ecf3d3e6bb28c970ff88024ef6c070f03244c6966a48a92d21/magmacrunch-0.20.1.tar.gz"
   sha256 "6fd367adadbf5f1087df8098b2d5aefb69008f8cf5c2a7f52ec9f72303117326"
   # Not an open-source licence. The engine underneath (texastoast) is
