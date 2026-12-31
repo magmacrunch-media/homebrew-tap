@@ -3,26 +3,23 @@ class Magmacrunch < Formula
 
   desc "Terminal arcade - a card grid of every installed cabinet"
   homepage "https://magmacrunch.com/ware/magmacrunch/"
-  url "https://files.pythonhosted.org/packages/a0/50/d7bfd9cff4ecf3d3e6bb28c970ff88024ef6c070f03244c6966a48a92d21/magmacrunch-0.20.1.tar.gz"
-  sha256 "6fd367adadbf5f1087df8098b2d5aefb69008f8cf5c2a7f52ec9f72303117326"
+  url "https://files.pythonhosted.org/packages/63/b3/04c13d8b96ffcb9f675f1eb8492b2ea3ee619e4225730bc2e40965adc83b/magmacrunch-1.1.0.tar.gz"
+  sha256 "c34fab3cf10ff4c5a3771b4f72cc7e08d9e1230e34b2cbfb16cfabe9af3feaad"
   # Not an open-source licence. The engine underneath (texastoast) is
   # Apache-2.0; the arcade and the games it seats are not, and a package cannot
   # be more permissive than what it depends on.
   license "PolyForm-Noncommercial-1.0.0"
-
-  bottle do
-    root_url "https://github.com/magmacrunch-media/homebrew-tap/releases/download/magmacrunch-0.20.1"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:   "05afa3004f8149e4e12da6a7d48eac60ec88df417c76f02995c03f040928938d"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia: "3772aab29ca5b4168522a55c10f97c2044f98a08622af881eb8558b105c5dabe"
-    sha256 cellar: :any_skip_relocation, arm64_linux:   "515273e77d4ca9acac745ed1733941fe14e2e3dc929ef7ae00279e7940f045c2"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:  "8d6588e0d5ba0cef5cd6722c01ac2e5914d2d6c083fee6a9c7d63cbf0b8b530a"
-  end
 
   depends_on "python@3.12"
 
   resource "linkify-it-py" do
     url "https://files.pythonhosted.org/packages/eb/8a/96f4a7347bf753e2b383d4b6234ad3a913549015472884c85ff3705b6663/linkify_it_py-2.2.3.tar.gz"
     sha256 "a0b0f5a80780d0898e414976c3f1aebba64247f2cdcefaa3f9565a8e1af7a767"
+  end
+
+  resource "magma-py" do
+    url "https://files.pythonhosted.org/packages/8d/6f/7726e0dbee58958d32952ea1070f9a200118be1e59bac8826097e44e9241/magma_py-0.2.0.tar.gz"
+    sha256 "28ed109db0c9befcfe5724fe32586ce61a23a4ee5a881992c24011119df7298a"
   end
 
   resource "magmacrunch-backgammon" do
@@ -61,8 +58,8 @@ class Magmacrunch < Formula
   end
 
   resource "magmacrunch-george-boole" do
-    url "https://files.pythonhosted.org/packages/af/75/78fb9dbd9621a8111ddb9e7b53bf88963a4f3926f03c88cbfc9986bc77f3/magmacrunch_george_boole-0.5.7.tar.gz"
-    sha256 "0b16c3c38502e2f31b73ca6cf97650e2e8084e7b7e113cf9344dabaf035daf76"
+    url "https://files.pythonhosted.org/packages/7c/4f/91be4d51dcf691744ffb22f138968ce4404d6f3d39e4a9240201155093d7/magmacrunch_george_boole-0.6.0.tar.gz"
+    sha256 "ec4cd65019fa4690988c6e4ff03b18e317a8a3e95568e24b7c5ac2ab53153376"
   end
 
   resource "magmacrunch-jhc" do
