@@ -10,6 +10,14 @@ class Magmacrunch < Formula
   # be more permissive than what it depends on.
   license "PolyForm-Noncommercial-1.0.0"
 
+  bottle do
+    root_url "https://github.com/magmacrunch-media/homebrew-tap/releases/download/magmacrunch-1.1.0"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:   "4bb9babdaecf6a9d9cd3ebec83e92fa739f8069d30ebf4914aa25b2c78ff8c6a"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia: "37fbe26aeae55f5cce078742d0478df030af1cfa9582a3e19918a6706696c973"
+    sha256 cellar: :any_skip_relocation, arm64_linux:   "6fcd19d8fe48a4124cfcf4385345602ef308495982bc6d03593fb5f8b5509c99"
+    sha256 cellar: :any_skip_relocation, x86_64_linux:  "d0664110984e9432a24822709439b57b41a54735a20c6b8bf374b234925df3e3"
+  end
+
   depends_on "python@3.12"
 
   resource "linkify-it-py" do
