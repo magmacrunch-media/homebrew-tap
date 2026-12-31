@@ -7,6 +7,14 @@ class Texastoast < Formula
   sha256 "852dd875a39eb4b203e053c1f91d575957b797380a9d0fb9fa10f4c7e27f69d1"
   license "PolyForm-Noncommercial-1.0.0"
 
+  bottle do
+    root_url "https://github.com/magmacrunch-media/homebrew-tap/releases/download/texastoast-0.18.0"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:   "d04afb189987c4bf599039a6ca15208e804ab6ab2efd4e3749749fea9a9a52df"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia: "f774dca7b7e3c4e03e3503f14c13343debe6fcf89ee80db337bc27c2007bd10f"
+    sha256 cellar: :any_skip_relocation, arm64_linux:   "3f2310aa9dd3d920e49167aca825a10c099885c1cafb5d463adffcf354e1430f"
+    sha256 cellar: :any_skip_relocation, x86_64_linux:  "5023c1f7c6a2fd1cff542edc36509882302d41b3d8ca104fb139f4115bad1887"
+  end
+
   depends_on "python@3.12"
 
   resource "magma-py" do
