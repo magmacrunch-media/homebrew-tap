@@ -3,17 +3,9 @@ class Texastoast < Formula
 
   desc "Python RPG engine with I2C hardware abstraction for magmacrunch game systems"
   homepage "https://magmacrunch.com/ware/texastoast/"
-  url "https://files.pythonhosted.org/packages/5c/6f/73e9dc3db581c51f1f8d383c3126e9f8d98eed29712b1af478eeed24ecff/texastoast-0.16.0.tar.gz"
-  sha256 "ed65e0c5573033430d0bab3ffe2d3b8d94330c87d8d00350f5c2ad479fbf8351"
+  url "https://files.pythonhosted.org/packages/4e/c2/1ef7f92c72b9b6696b2ff836ca474dd77f33289a52d1a38218e228066162/texastoast-0.17.0.tar.gz"
+  sha256 "a89b36fc3ca8ba9e21b5de4a058b92af31ea8e5d36e8ddc3d50faa68cd8ad267"
   license "PolyForm-Noncommercial-1.0.0"
-
-  bottle do
-    root_url "https://github.com/magmacrunch-media/homebrew-tap/releases/download/texastoast-0.16.0"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:   "66414b02030a9a5e40ac74cb10ba4867c9c9dc5416fab3c1d5c4f38d5cb9b8d6"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia: "ad3b83ed7ee260e5ff4b41b05e4b66e0cea04246d40ea32ebe8415bf6999a0a7"
-    sha256 cellar: :any_skip_relocation, arm64_linux:   "a2978cd6a3d0bd0572c7fb6edb04b077e06c391ce99a445e6f98a04cdad8b622"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:  "dbc80b860a0810123b953fb50be0d3a375865db3aadefa31443e818656e8f066"
-  end
 
   depends_on "python@3.12"
 
