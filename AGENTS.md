@@ -5,7 +5,8 @@ The Homebrew tap: three formulae, `magmacrunch`, `magmascript` and
 
 ## This repository is PUBLIC
 
-It is one of three in the organisation that are, and it stays public because a
+It is one of four in the organisation that are, as of 2027-01-01 (`.github`,
+`magma-themes` and `site` are the others), and it stays public because a
 private tap breaks `brew install` for everybody. Consequences that bite:
 
 - **Nothing secret goes in here**, and nothing derived from a secret.
